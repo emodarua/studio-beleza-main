@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studio Beleza</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Estilo base para o link */
+        .link-contorno {
+            font-family: Arial, sans-serif;
+            font-size: 2.0rem; /* Tamanho da fonte grande para ver o efeito */
+            text-decoration: none;
+            color: #0D0D0D; /* Cor azul inicial */
+
+            /* Adiciona uma transição suave para o efeito */
+            transition: all 0.2s ease-in-out;
+        }
+
+        /* O EFEITO ACONTECE AQUI */
+        .link-contorno:hover {
+            /* Define a largura e a cor do contorno */
+            -webkit-text-stroke-width: 1px;
+            -webkit-text-stroke-color:#3B1D29; /* Cor Tomate */
+
+            /* Opcional: Você pode querer que a cor de preenchimento mude ou suma */
+            /* color: #FF6347; */ /* Deixa o texto da mesma cor do contorno */
+            /* color: transparent; */ /* Deixa apenas o contorno visível */
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="https://chatgpt.com/backend-api/estuary/content?id=file_0000000042a061f58646f35e4f2ec18f&ts=489258&p=fs&cid=1&sig=165cde20519e28cb885c4f655bf2b2bf0439260cc1dabecba0a39a5862a10361&v=0" alt="">
+    <nav>
+        <h1>Studio beleza
+            <img src="../studio-beleza-main/assets/ChatGPT Image 24 de out. de 2025, 15_50_54.png" alt="">
+        </h1>
+        <a class="link-contorno" href="#services">Serviços</a>
+        <a class="link-contorno" href="#team">Equipe</a>
+        <a class="link-contorno" href="#contact">Contato</a>
+    </nav>                  
+</header>
+
+<section class="banner">
+    Bem-vindo ao Studio Beleza!
+</section>
+
+<section id="services" class="services">
+    <h2>Serviços</h2>
+    <p>Corte de cabelo feminino, masculino e infantil com técnicas variadas para todos os estilos e idades.</p>
+    <p>Coloração com tintas químicas e naturais, incluindo mechas, luzes e tonalização.</p>
+    <p>Tratamentos capilares de hidratação profunda, reconstrução e cauterização.</p>
+</section>
+
+<section id="team" class="team">
+    <div>
+        <img src="./assets/2bdc985dcf45c530f666f6af8f57176c.jpg" alt="Joana">
+        <p>Joana</p>
+    </div>
+    <div>
+        <img src="./assets/Cabeleireiro com sorriso e ferramentas.png" alt="Carlos">
+        <p>Carlos</p>
+    </div>
+    <div>
+        <img src="./assets/cabeleireiro.png" alt="Maria">
+        <p>Maria</p>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contato</h2>
+    <input type="text" placeholder="Seu nome">
+    <input type="email" placeholder="Seu e-mail">
+    <textarea placeholder="Mensagem"></textarea>
+    <button id="sendBtn">Enviar</button>
+</section>
+
+<footer>
+    <p>Siga-nos: 
+        <a href="#">Facebook</a> | 
+        <a href="#">Instagram</a> | 
+        <a href="#">WhatsApp</a>
+    </p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
